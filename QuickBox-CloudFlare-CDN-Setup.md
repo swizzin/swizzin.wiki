@@ -1,3 +1,5 @@
+This is the original write up of how to install the CloudFlare reverse proxy for Plex from the QuickBox forums. Since the forums and site are currently gone, I have decided to host it here, for posterity, for as long as this project remains on github.
+
 The following Wiki article will take you through how to Set up a CDN for Plex with CloudFlare & NGINX.
 
 Difficulty: Moderate
