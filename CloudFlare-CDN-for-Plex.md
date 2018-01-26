@@ -1,6 +1,6 @@
 The following Wiki article will take you through how to Set up a CDN for Plex with CloudFlare & swizzin.
 
-Difficulty: Moderate
+Difficulty: Easy (easier than a QuickBox install, for sure!)
 
 Requirements:
 
