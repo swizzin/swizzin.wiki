@@ -33,7 +33,7 @@ export CF_Key={YOUR CF API KEY}
 export CF_Email={YOUR CF EMAIL}
 ```
 
-Once you have defined these variables then get the certificates and install them to your nginx directory:
+Once you have defined these variables then get the certificates and install them to your nginx directory. You can copy and paste these commands if you have defined your variables correctly, as above:
 
 ```
 mkdir -p /etc/nginx/ssl/${hostname}
