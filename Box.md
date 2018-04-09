@@ -59,5 +59,6 @@ The panel fix-disk command change the disk widget in the web panel to root or ho
 #### `box list`
 The list command will list packages available to be managed by box.
 
-
+#### `box rtx`
+To starts the r(u)Torrent extras management interface (rtx alone will also do)
  
