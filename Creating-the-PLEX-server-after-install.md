@@ -12,8 +12,9 @@ First we need to setup the tunnel. This has different steps depending on your OS
 2. Once you have added your connection information, look at the left menubar.
 Go into: Connection - SSH - Tunnels
 3. Here you need to set `Source Port: 8888` and `Destination: localhost:32400`.
-4. Go to the top of the left menubar and click `Sessions` and then save your profile.
-5. Now SSH into your server.
+4. Press the “Add” button.
+5. Go to the top of the left menubar and click `Sessions` and then save your profile.
+6. Now SSH into your server.
 
 
 ##### Linux/OS X
