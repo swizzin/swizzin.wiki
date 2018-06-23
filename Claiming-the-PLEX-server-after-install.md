@@ -19,7 +19,8 @@ Go into: Connection - SSH - Tunnels
 
 ##### Linux/OS X
 
-Open a terminal a and issue the command (change username and IP): `ssh username@yourIPorHost.com -L 8888:localhost:32400`
+Open a terminal a and issue the command (change username and IP): 
+        `ssh username@yourIPorHost.com -L 8888:localhost:32400`
 
 ### 2. Claim Plex
 
