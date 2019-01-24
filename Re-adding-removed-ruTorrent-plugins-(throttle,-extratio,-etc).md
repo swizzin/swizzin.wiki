@@ -6,7 +6,7 @@ Re-adding them is easy.
 cd /srv/rutorrent/plugins
 svn co https://github.com/novik/rutorrent/trunk/plugins/extratio
 chown -R www-data: extratio
-systemctl restart php7.0-fpm
+systemctl restart php7.2-fpm
 ```
 
 Simply replace extratio with the plugin of your choice!
