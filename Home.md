@@ -1,1 +1,1 @@
-Welcome to the swizzin wiki!
+Documentation has moved to https://docs.swizzin.ltd
